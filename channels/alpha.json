@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "app": "hll-overlay",
+  "name": "HLL Overlay",
+  "version": "0.15.0",
+  "channel": "alpha",
+  "tag": "v0.15.0",
+  "sourceRepo": "JerryT2T/hll-overlay",
+  "sourceCommit": "18eb0685469b43dbcd5ae80ff69e43002d0ccf90",
+  "publishedAt": "2026-11-29T10:01:27.188Z",
+  "notesUrl": "https://github.com/JerryT2T/hll-overlay-releases/releases/tag/v0.15.0",
+  "assets": [
+    {
+      "name": "HLL-Overlay-Setup-x64.exe",
+      "kind": "installer",
+      "size": 98786437,
+      "sha256": "a057b2e81ed0b75b955ae9be4b6294a595b3e169780736a2bf2faf0b7ef8336a",
+      "url": "https://github.com/JerryT2T/hll-overlay-releases/releases/download/v0.15.0/HLL-Overlay-Setup-x64.exe"
+    },
+    {
+      "name": "HLL-Overlay-portable-x64.zip",
+      "kind": "portable",
+      "size": 98638099,
+      "sha256": "6d8ea44d52e3a04ef2aeddea3d0fb53fcdd0652c44f64797ce9641d1c2cfc2e6",
+      "url": "https://github.com/JerryT2T/hll-overlay-releases/releases/download/v0.15.0/HLL-Overlay-portable-x64.zip"
+    }
+  ]
+}
